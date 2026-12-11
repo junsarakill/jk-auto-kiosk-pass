@@ -1,7 +1,8 @@
 // ==UserScript==
-// @name         키오스크 자동 입력
+// @name         kiosk free pass
+// @description 키오스크 자동 입력
 // @namespace    http://tampermonkey.net/
-// @version      0.2
+// @version      0.3
 // @author       JKAKK
 // @match        https://kio.ac/*
 // @updateURL    https://raw.githubusercontent.com/junsarakill/jk-auto-kiosk-pass/main/JKAKP.user.js
